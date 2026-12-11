@@ -1,4 +1,4 @@
-# OpenCoK
+# OpenCoK (Paused to Fev/2027)
 
 OpenCoK is an independent Clash of Kings mod with an open-source server that lets communities run their own realms and customize the game rules.
 
